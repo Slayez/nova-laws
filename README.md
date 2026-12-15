@@ -1,7 +1,8 @@
 # Nova Laws — законодательная база San Andreas
 
-Офлайн-база законов сервера **Nova RP** (штат San Andreas), собранная с официального форума
-[forum.nova-rp.com/forums/1478](https://forum.nova-rp.com/forums/1478/).
+Офлайн-база законов и правил сервера **Nova RP** (штат San Andreas), собранная с официального форума:
+законы — [forum.nova-rp.com/forums/1478](https://forum.nova-rp.com/forums/1478/),
+правила проекта — [forum.nova-rp.com/forums/893](https://forum.nova-rp.com/forums/893/).
 
 Репозиторий используется как источник данных для приложения **Nova Law Helper**:
 приложение скачивает `bundle.json` с GitHub и ищет по нему локально, без интернета.
@@ -10,10 +11,12 @@
 
 | Путь | Что внутри |
 |---|---|
-| `laws/*.md` | 37 документов: посты темы в Markdown, мета-блок в начале файла |
-| `meta.json` | массив записей `{ id, title, url, forum, file, posts, author, date, chars }` |
+| `laws/*.md` | 37 законов: посты темы в Markdown, мета-блок в начале файла |
+| `rules/*.md` | 39 правил проекта: посты темы в Markdown, мета-блок в начале файла |
+| `meta.json` | массив записей законов `{ id, title, url, forum, file, posts, author, date, chars }` |
+| `rules/meta.json` | массив записей правил (тот же набор полей + `kind: "rules"`, `section`) |
 | `index.md` | оглавление со ссылками на темы форума и локальные файлы |
-| `bundle.json` | единый файл для автообновления приложения (все законы + метаданные) |
+| `bundle.json` | единый файл для автообновления приложения (все законы и правила + метаданные, поле `kind`) |
 
 Формат имени файла: `<id темы> - <название>.md`.
 
@@ -42,9 +45,13 @@
 1. Открыть форум и получить свежие cookie (на форуме стоит JS-челлендж):
    запустить Opera GX с отдельным профилем и портом `9222`, затем
    `python tools/probe.py` (см. `D:\ai\RP\laws\README.md`).
-2. `python tools/download.py` — перекачать темы в `laws/md` и `meta.json`.
+2. `python tools/download.py` — перекачать темы законов в `laws/md` и `meta.json`.
+   Правила: `python tools/probe893.py` (обновить cookie под форум 893),
+   `python tools/collect893.py` (собрать список тем подразделов 893),
+   `python tools/download_rules.py` — перекачать темы в `rules/md` и `rules/meta.json`.
 3. `python tools/build_index.py` — пересобрать `laws.db` и `index.md`.
-4. Скопировать обновлённые `laws/*.md`, `meta.json`, `index.md` в этот репозиторий.
+4. Скопировать обновлённые `laws/*.md`, `meta.json`, `index.md`, `rules/*.md`,
+   `rules/meta.json` в этот репозиторий.
 5. Пересобрать файл автообновления:
    `python tools/make_bundle.py`
 6. Закоммитить изменения:
