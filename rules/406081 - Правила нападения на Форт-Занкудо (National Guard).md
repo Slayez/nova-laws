@@ -23,7 +23,7 @@
 
   
 
-**1.1** На данное мероприятие действуют [общие правила мероприятий.](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fforum.grand-rp.su%2Fthreads%2F406248%2F&ctx=1x49TWqNAMJ4d4JJAzo2KdgmAvuaWMKrXcKe59hiHrQ2Rz6snGnUpsY4lS20VaLZfhR7GLPAF6LKx6L6aGpQwhZnvp7JHtexkw5cASiCrhqJsO5f130UGyqIXyyLnCv8FyrcvUAYfQD2cOcemrPqEvHrmTQqN8ziZ71SD_Nqnt0blYrBSEdr6wA&hash=Ny5aqrJhKcCFtkWq7qUgf6uvBBMSbJXXSpexxBQAj-s) 
+**1.1** На данное мероприятие действуют [общие правила мероприятий.](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fforum.grand-rp.su%2Fthreads%2F406248%2F&ctx=3lrV-DXxv3Zm9TsG-cgG0kE-WubsTObp4E9-YGXPV5zni05_a-lA0srp3407iELFZluCw6P8kFd7Nb6t3GeI0au2fBAjSfru78VrdvVNLUaK3V5XeYsVoMuRNWAx7ADv2UijTXm7Arzl6sDSkUZPCx1MKOaMcGF7fKaktchG4qMcmlBHQ1s7RlE&hash=btiUAYnvufQhdpsGV79W6XK3AT7BCd873lONzILnpXs) 
 
 **1.2** Минимальное кол-во участников при нападении/обороны Форта-Занкудо составляет: от **Crime структур - 5** игроков, от **State структур - 5 игроков**. | **JAIL - до 120 минут.**
 
