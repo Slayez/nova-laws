@@ -52,7 +52,7 @@
     "posts": 1,
     "author": "Nikita Toretto",
     "date": "2026-10-31T21:29:00+0300",
-    "chars": 38577
+    "chars": 38588
   },
   {
     "id": "412048",
@@ -173,7 +173,7 @@
     "posts": 1,
     "author": "Nikita Toretto",
     "date": "2026-10-31T20:40:12+0300",
-    "chars": 20631
+    "chars": 20331
   },
   {
     "id": "412075",
@@ -195,7 +195,7 @@
     "posts": 1,
     "author": "Nikita Toretto",
     "date": "2026-10-31T20:33:53+0300",
-    "chars": 22018
+    "chars": 22141
   },
   {
     "id": "412072",
@@ -272,7 +272,7 @@
     "posts": 1,
     "author": "Nikita Toretto",
     "date": "2026-10-31T20:15:23+0300",
-    "chars": 21194
+    "chars": 21188
   },
   {
     "id": "412062",
@@ -360,6 +360,6 @@
     "posts": 1,
     "author": "Nikita Toretto",
     "date": "2026-10-31T19:25:42+0300",
-    "chars": 21597
+    "chars": 20970
   }
 ]

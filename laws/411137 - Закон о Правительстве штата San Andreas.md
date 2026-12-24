@@ -434,4 +434,4 @@
 ## Пост 3 — Alex Rons (2026-12-23T11:44:08+0300)
 
 **Изменения закона от 23.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №10)  
-Перечень изменений: [Законопроект №10. Неприкосновенность и угроза жизни](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1I1C_zpGlWvWW7O9ewF1XCHrp0quyvOZbGW0nmnXggo8%2Fedit%3Ftab%3Dt.0&ctx=sgRbHoBj31DtteMWKrBSPozNA28OiO4TubfNAF0pJySoLaObzLRxA0hwjUj4o9a6ZWy5dONJzFkHAPOEoFvUAYcXPY69ci-t-1CLG-oonRvNSlahn88VgWUPPQoRL0kpYT6_89HPDb6MJGf8zuHQcNnw483241TDa4MFPb92mNpCE6VMDbr1TW8&hash=nnNRWR79bYbviaNzw_FrO1QiRZX06x1FGYWCYiJmMFU)
+Перечень изменений: [Законопроект №10. Неприкосновенность и угроза жизни](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1I1C_zpGlWvWW7O9ewF1XCHrp0quyvOZbGW0nmnXggo8%2Fedit%3Ftab%3Dt.0&ctx=w_1UV3I5RqkkJXryYX8NA-AL3ExaahJNW4oGxqTfaGGBTXm9jHlxfx6fPz0qgSz1JznQwVGXZIOcaM-g1s9ffNgFqJ2clvBvo72wLqxYMc-9qolcrq3Z7W6akl1eEEEPaPHZluebAW09fJthmJKg1vwPKxW1Xxks2pbjDfsZTV7fo8XK3a_Ye2c&hash=r0wUNqSafEsLyEg7Be6cSAF0AafY2Y5Ym-HYHY-0ioE)

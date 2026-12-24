@@ -532,9 +532,9 @@
 ## Пост 3 — Alex Rons (2026-12-23T11:22:55+0300)
 
 **Изменения закона от 23.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №9)  
-Ознакомиться с законопроектом и внесенными изменениями можно по ссылке: [Законопроект №9. Что вправе делать IB и когда можно задержать агента — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F11zjC05FJz2Lx9PICBCxsGVv1u4brP2C4XgB5y9S2WDc%2Fedit%3Ftab%3Dt.0&ctx=CaDNmvBSbLl7E-TNAtXk0ugl_XHSbS0N1RIJwdILcFGGwN7HP2P5naFaAfB9ipvcRiUTHMCqzS6BxoOxkgVvzh1MSx4n5TKKv9up8_tEy6PLKa0G41Z14saP1LGKVkQcCZMCJT0q1fEg_39-B3fkLcNQge7JAS8TxZQ96CPiHgVIDH6VMkPVQnY&hash=AnrR1U5yRyxvGT5fgdCWuXxF-kSAiwXn6_kGHVGAI3I)
+Ознакомиться с законопроектом и внесенными изменениями можно по ссылке: [Законопроект №9. Что вправе делать IB и когда можно задержать агента — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F11zjC05FJz2Lx9PICBCxsGVv1u4brP2C4XgB5y9S2WDc%2Fedit%3Ftab%3Dt.0&ctx=mJOlj2P6EOBzfdB1CmB0-t3P4Qo7svB4hCJgl8sz9oaBbdTguAZcHbDkaXdNyHqz2yEp57XLDqYlYTTiYg3_nLuZPPRKaLJr2nQ1tBjv-7pI8fpEecYWqxFFkn1qS9Oma1k7IR_GqvnXYH6JIXFVi7EIgEwb28kFGghzPuoxAlMfR0-Msr5hvvE&hash=1glky5BgU7cMMW6pXNkGK_yJgA6b2KOXfWTUIhK9vcs)
 
 ## Пост 4 — Alex Rons (2026-12-23T12:35:39+0300)
 
 **Изменения закона от 23.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №14)  
-Перечень изменений: [Законопроект №14. Опознавательный знак и подтверждение службы в IB — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1-TWzWM0ZSido82a7EcWrYbTTVZUrCGDkhRfiUvNPafA%2Fedit%3Ftab%3Dt.0&ctx=0OmYWpjrq24uoLu9lG-sSnftm5FQ0XwpBDqlhOfZzksG1nNNwjT29XuPtPxiBoUumkSWMfoKfP8-3NYkHyD3oArQQYDx2B1hZJxCLFP0nPtWFGPDKNIbZCA40tTS_ESgCrIxj1HcMRqSYr_PR_-I4hBSTp5URTXftZ7Wy-tpD3PK98UGswJqtMs&hash=1e_Q6hns-q6IlbUvjv3WKygpXSqpbGFb5szokuAlMQg)
+Перечень изменений: [Законопроект №14. Опознавательный знак и подтверждение службы в IB — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1-TWzWM0ZSido82a7EcWrYbTTVZUrCGDkhRfiUvNPafA%2Fedit%3Ftab%3Dt.0&ctx=c5MyRZzYa0SCvF98MqXez4pGNrtjUOuPeUQ-gvBZfojkmvAtJBFJ45MvAUxjvh0MD8_nsCeIUxi7VqC07noDx0VVbTd0sgo-pf5gQ7Foi2Gs4QAScraF_UV6wtructO0j75W71W3pB5CKKSwfxY4gxN9dYXxg4OMKOy03fJSo2CduJC9FS9TZ14&hash=Bn7HX1SwR5uHZ5XCiY_BL2ORD4tYADzi4xCYV_9fBnM)
