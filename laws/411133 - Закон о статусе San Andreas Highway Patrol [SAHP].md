@@ -3,7 +3,7 @@
 - Источник: https://forum.nova-rp.com/threads/411133/
 - Автор: Jonny Makalister
 - Дата: 2026-10-21T04:39:20+0300
-- Постов: 2
+- Постов: 3
 
 ---
 
@@ -149,7 +149,7 @@ SAHP имеет право проводить по решению руковод
 **ч. 7.** Действия (бездействие) сотрудника SAHP, нарушающие права и законные интересы гражданина, общественного объединения, религиозной и иной организации, могут быть обжалованы через прокуратуру согласно действующему законодательству.  
   
 **ч. 8.** Министр Национальной Безопасности:  
-а) Занимает должность в Департаменте Национальной Безопасности штата Сан-Андреас и несет ответственность за все вопросы, касающиеся SAHP перед Губернатором;  
+а) Возглавляет Министерство внутренней безопасности штата Сан-Андреас и отвечает перед Губернатором за вопросы деятельности SAHP в пределах полномочий, установленных законом;  
 б) Представляет и обосновывает политику SAHP, её планы, программы и бюджет перед Губернатором;  
 в) Имеет доступ ко всем базам данных и документам SAHP;  
 г) Проводит совещания с руководством SAHP для обсуждения вопросов и обеспечения направления работы;  
@@ -159,3 +159,8 @@ SAHP имеет право проводить по решению руковод
 
 **Изменения закона от 23.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №14)  
 Перечень изменений: [Законопроект №14. Опознавательный знак и подтверждение службы в IB — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1-TWzWM0ZSido82a7EcWrYbTTVZUrCGDkhRfiUvNPafA%2Fedit%3Ftab%3Dt.0&ctx=wdKF0O1M0UE9XeIXswwCStn-FD_Zgy_PEy4dY3U3XHJf6HksqaA1Ee5X_7CnQuCzvJ6HAi2Ig1O5CGV_vzAYIHeFVu5f_wbiTw4l0UxRXN53Sd1C8Cf3hP6WI4lLnfj4T_7glA8OGQl8S28LCgV7-szn-XQqvRRzuxDKhRt-SJjssXxdiaXX95c&hash=M24G-ybCFAjDicNGlJYVUfAeAlXH1aj7noiftgYrFvY)
+
+## Пост 3 — Alex Rons (2026-12-25T07:54:12+0300)
+
+**Изменения закона от 25.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №17)  
+Перечень изменений: [Законопроект №17. Проверка законодательства — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1_vR7b3ethLnDvLTXXURcCwRVIDu8RD9B5K_LLWsFuk0%2Fedit%3Ftab%3Dt.0&ctx=7pv81y1-MhpmSMwqkBy78GOvA8g7swb8Lk96KggKxvF2OOh_4Yvi5XTL8U_7d9cag5xR0q8qIhJ6bE8PO9X_7wWNcfY5xP27EaE4J9JNwEf11zoWSp2KDWQQ6uG6lfLMNVubYogMdgZTH2sxdWeY_3JbTpmm0GeQXJoNAw6l6QVdA78GO_0se4o&hash=9hwGxXtcncyEWxdOcVOXCUSpRtTCCX14Pzwyrigm5Oc)

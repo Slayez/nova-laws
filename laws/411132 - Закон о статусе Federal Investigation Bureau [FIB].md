@@ -3,7 +3,7 @@
 - Источник: https://forum.nova-rp.com/threads/411132/
 - Автор: Jonny Makalister
 - Дата: 2026-10-21T04:39:09+0300
-- Постов: 4
+- Постов: 5
 
 ---
 
@@ -268,7 +268,7 @@
 4. Организация и проведение тренировок, в том числе совместно с другими государственными структурами;
 5. Реагирование на экстренные коды;
 6. Использование силовых методов задержания, а также огнестрельного вооружения при малейшей угрозе сотрудникам или гражданским лицам;
-7. По запросу сотрудников CID передавать задержанных с целью проведения дальнейших следственных мероприятий.
+7. При запросе CID на передачу для допроса передавать задержанного в соответствии с ст. 9.4 ПК. Для иных следственных действий передавать задержанного в порядке, предусмотренном ПК, а также передавать время и материалы задержания по ст. 3.4 ПК.
 
 ч. 2. Руководство деятельностью подразделения ATF осуществляет старший состав ATF, а также Директор FIB и его Заместители в пределах полномочий.  
   
@@ -412,7 +412,8 @@
 ч. 1. Обычный надзор – осуществляется сотрудниками IB по собственной инициативе при наличии оперативного интереса или в рамках плановых мероприятий. Надзор считается начатым с момента фактического принятия уполномоченным должностным лицом IB решения о проведении наблюдения, сборе или анализе информации в отношении конкретного объекта, вне зависимости от местонахождения объекта надзора. Достаточным основанием для начала является внутреннее волеизъявление сотрудника, действующего в пределах своих должностных полномочий.  
 ч. 2. Усиленный надзор – вводится в случае поступления к должностным лицам IB сведений, сообщений, рапортов, заявлений, оперативных материалов или иных достоверных данных о возможном нарушении законодательства со стороны объекта надзора. В отличие от обычного надзора, сопровождается увеличенным количеством сотрудников, задействованных в надзорных мероприятиях в отношении данного объекта.  
 ч. 3. Решение о переходе к усиленному надзору принимается руководством IB.  
- **Примечание к ч.1, ч.2, ч.3:** После требования по ст. 13.7 ПК до подтверждения своей службы в IB агент не вправе оставаться на территории в целях надзора, участвовать в задержании как наблюдатель, запрашивать документы или получать материалы в этом качестве, если на то нет иных законных оснований.  
+  
+**Примечание к ч.1, ч.2, ч.3:** После требования по ст. 13.7 ПК до подтверждения своей службы в IB агент не вправе оставаться на территории в целях надзора, участвовать в задержании как наблюдатель, запрашивать документы или получать материалы в этом качестве, если на то нет иных законных оснований.  
   
 **Статья 21.4.** Порядок передачи делопроизводств и ответственность.  
 ч. 1. Сотрудники IB перед передачей делопроизводства в Офис Генерального Прокурора или иные инстанции обязаны согласовать собранные материалы с руководством IB. Согласование может быть выражено в устной, письменной или иной форме, подтверждающей ознакомление руководства с материалами.  
@@ -532,9 +533,14 @@
 ## Пост 3 — Alex Rons (2026-12-23T11:22:55+0300)
 
 **Изменения закона от 23.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №9)  
-Ознакомиться с законопроектом и внесенными изменениями можно по ссылке: [Законопроект №9. Что вправе делать IB и когда можно задержать агента — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F11zjC05FJz2Lx9PICBCxsGVv1u4brP2C4XgB5y9S2WDc%2Fedit%3Ftab%3Dt.0&ctx=Wnt_2qMI6Ep44WjFl83jfGWFhwv6Ll6e3K7bNJjfWuzS8jPflt-0Gm7-eDsPfccTpGOSF7KYoqBKnE1yL0vg32oFVWTTpSGR_w2uEfEmAGYJ7heidyqFC5DyaZgmDRBM86JoiR3PIU0iD8ReoJQPThzPZXHhUqe6sLB0zAV0BWEmy6UL-m32ebs&hash=4u4ZO6lmtD_KyQB_wZuLM_SeOAImF-9Q7f1YDg2XakU)
+Ознакомиться с законопроектом и внесенными изменениями можно по ссылке: [Законопроект №9. Что вправе делать IB и когда можно задержать агента — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F11zjC05FJz2Lx9PICBCxsGVv1u4brP2C4XgB5y9S2WDc%2Fedit%3Ftab%3Dt.0&ctx=P0-QgBi-bBj-nuQUQbtE62VxmLEh0kZsgSGwvcJ398RINzGhzDdIFFAIE4Xf4gaipnDgDDoejktbdf9xRIV8eB5eVpzFZ7uxRFMLo5gib5wglCePIS2TvbYeB1TnbyAqHlbphPgpQI9AyjCC7bBvstY2EL_E-NZyVwxNjfv_VZe5vpB4Q5SNG78&hash=ia2uJrDC_AQgzNB46Mlc6LRpEoCa7tbIy66exF9Og0Y)
 
 ## Пост 4 — Alex Rons (2026-12-23T12:35:39+0300)
 
 **Изменения закона от 23.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №14)  
-Перечень изменений: [Законопроект №14. Опознавательный знак и подтверждение службы в IB — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1-TWzWM0ZSido82a7EcWrYbTTVZUrCGDkhRfiUvNPafA%2Fedit%3Ftab%3Dt.0&ctx=4izWG8JbafQe5vA9_87_QDMOeFWmePFMR6s2l8hx16rPXGyVLzKSGvM-oktEFeHO2Od7SGWcHdpVb7YXNtgyGJIf6e3HP5PglhhP4mPunZs3hfHfwbgD7C-CXp8zkQs3UUqEL3LGHK2IHXyIzJTvZSs8kyY3OAcQKWP2HLxq6KA245wPyraWwfU&hash=DsnU7m4JlUhqcpj5t8lsCTlYjq2hkazTl-NmOIedCMI)
+Перечень изменений: [Законопроект №14. Опознавательный знак и подтверждение службы в IB — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1-TWzWM0ZSido82a7EcWrYbTTVZUrCGDkhRfiUvNPafA%2Fedit%3Ftab%3Dt.0&ctx=t6PLU4rj3VqlJ3qlLA_EK9iLj376ZEp13TNHiUXAlIrKvJIzdNL47l-UT6-F6VR33McH0z2HXK3pCENx4NFvTAg08m2E_TLpnYVCDtfCyjqYy1IL_WiyVrA3OSNqXXAZFzg9YQQtdzJFmEhWEZ-CBfVNZuTrUmvgE3YmbKhTvRNCQkxio_uvssk&hash=HKa8UBrgFVaR8FicXqPWL_i6yMpax9v5JLcERIp9ogI)
+
+## Пост 5 — Alex Rons (2026-12-25T07:56:29+0300)
+
+**Изменения закона от 25.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №17)  
+Перечень изменений: [Законопроект №17. Проверка законодательства — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1_vR7b3ethLnDvLTXXURcCwRVIDu8RD9B5K_LLWsFuk0%2Fedit%3Ftab%3Dt.0&ctx=7pv81y1-MhpmSMwqkBy78GOvA8g7swb8Lk96KggKxvF2OOh_4Yvi5XTL8U_7d9cag5xR0q8qIhJ6bE8PO9X_7wWNcfY5xP27EaE4J9JNwEf11zoWSp2KDWQQ6uG6lfLMNVubYogMdgZTH2sxdWeY_3JbTpmm0GeQXJoNAw6l6QVdA78GO_0se4o&hash=9hwGxXtcncyEWxdOcVOXCUSpRtTCCX14Pzwyrigm5Oc)
