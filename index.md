@@ -23,14 +23,14 @@
 | 15 | [Закон «О публичных мероприятиях»](https://forum.nova-rp.com/threads/411149/) | Jonny Makalister | 2026-10-21 | 1 | `411149 - Закон «О публичных мероприятиях».md` |
 | 16 | [Закон «О средствах массовой информации штата San Andreas»](https://forum.nova-rp.com/threads/411150/) | Jonny Makalister | 2026-10-21 | 1 | `411150 - Закон «О средствах массовой информации штата San Andreas».md` |
 | 17 | [Закон о документообороте](https://forum.nova-rp.com/threads/411136/) | Jonny Makalister | 2026-10-21 | 1 | `411136 - Закон о документообороте.md` |
-| 18 | [Закон о Правительстве штата San Andreas](https://forum.nova-rp.com/threads/411137/) | Jonny Makalister | 2026-10-21 | 3 | `411137 - Закон о Правительстве штата San Andreas.md` |
-| 19 | [Закон о статусе Emergency Medical Service [EMS]](https://forum.nova-rp.com/threads/411131/) | Jonny Makalister | 2026-10-21 | 2 | `411131 - Закон о статусе Emergency Medical Service [EMS].md` |
-| 20 | [Закон о статусе Federal Investigation Bureau [FIB]](https://forum.nova-rp.com/threads/411132/) | Jonny Makalister | 2026-10-21 | 5 | `411132 - Закон о статусе Federal Investigation Bureau [FIB].md` |
-| 21 | [Закон о статусе Los Santos Police Department [LSPD]](https://forum.nova-rp.com/threads/411134/) | Jonny Makalister | 2026-10-21 | 3 | `411134 - Закон о статусе Los Santos Police Department [LSPD].md` |
-| 22 | [Закон о статусе San Andreas Highway Patrol [SAHP]](https://forum.nova-rp.com/threads/411133/) | Jonny Makalister | 2026-10-21 | 3 | `411133 - Закон о статусе San Andreas Highway Patrol [SAHP].md` |
-| 23 | [Закон о статусе United States Secret Service [USSS]](https://forum.nova-rp.com/threads/411130/) | Jonny Makalister | 2026-10-21 | 3 | `411130 - Закон о статусе United States Secret Service [USSS].md` |
-| 24 | [Закон об охоте и о сохранении охотничьих ресурсов](https://forum.nova-rp.com/threads/411151/) | Jonny Makalister | 2026-10-21 | 1 | `411151 - Закон об охоте и о сохранении охотничьих ресурсов.md` |
-| 25 | [Закон штата San-Andreas о закрытых, охраняемых и особо охраняемых территорий штата San-Andreas](https://forum.nova-rp.com/threads/411144/) | Jonny Makalister | 2026-10-21 | 4 | `411144 - Закон штата San-Andreas о закрытых, охраняемых и особо охраняемых территорий штата San-Andreas.md` |
+| 18 | [Закон о закрытых, охраняемых и особо охраняемых территориях штата San-Andreas](https://forum.nova-rp.com/threads/411144/) | Jonny Makalister | 2026-10-21 | 4 | `411144 - Закон о закрытых, охраняемых и особо охраняемых территориях штата San-Andreas.md` |
+| 19 | [Закон о Правительстве штата San Andreas](https://forum.nova-rp.com/threads/411137/) | Jonny Makalister | 2026-10-21 | 3 | `411137 - Закон о Правительстве штата San Andreas.md` |
+| 20 | [Закон о статусе Emergency Medical Service [EMS]](https://forum.nova-rp.com/threads/411131/) | Jonny Makalister | 2026-10-21 | 2 | `411131 - Закон о статусе Emergency Medical Service [EMS].md` |
+| 21 | [Закон о статусе Federal Investigation Bureau [FIB]](https://forum.nova-rp.com/threads/411132/) | Jonny Makalister | 2026-10-21 | 5 | `411132 - Закон о статусе Federal Investigation Bureau [FIB].md` |
+| 22 | [Закон о статусе Los Santos Police Department [LSPD]](https://forum.nova-rp.com/threads/411134/) | Jonny Makalister | 2026-10-21 | 3 | `411134 - Закон о статусе Los Santos Police Department [LSPD].md` |
+| 23 | [Закон о статусе San Andreas Highway Patrol [SAHP]](https://forum.nova-rp.com/threads/411133/) | Jonny Makalister | 2026-10-21 | 3 | `411133 - Закон о статусе San Andreas Highway Patrol [SAHP].md` |
+| 24 | [Закон о статусе United States Secret Service [USSS]](https://forum.nova-rp.com/threads/411130/) | Jonny Makalister | 2026-10-21 | 3 | `411130 - Закон о статусе United States Secret Service [USSS].md` |
+| 25 | [Закон об охоте и о сохранении охотничьих ресурсов](https://forum.nova-rp.com/threads/411151/) | Jonny Makalister | 2026-10-21 | 1 | `411151 - Закон об охоте и о сохранении охотничьих ресурсов.md` |
 | 26 | [Закон “Об оперативно-розыскной деятельности"](https://forum.nova-rp.com/threads/411419/) | Asura Catlaw | 2026-10-23 | 1 | `411419 - Закон “Об оперативно-розыскной деятельности.md` |
 | 27 | [Избирательный кодекс штата Сан-Андреас](https://forum.nova-rp.com/threads/413545/) | Mangich Flannerio | 2026-11-23 | 1 | `413545 - Избирательный кодекс штата Сан-Андреас.md` |
 | 28 | [Конституция Штата San-Andreas](https://forum.nova-rp.com/threads/411159/) | Jonny Makalister | 2026-10-21 | 1 | `411159 - Конституция Штата San-Andreas.md` |

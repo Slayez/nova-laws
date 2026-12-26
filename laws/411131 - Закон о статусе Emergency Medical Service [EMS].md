@@ -187,4 +187,4 @@ Emergency Medical Service (далее EMS) - является службой н�
 ## Пост 2 — Alex Rons (2026-12-23T12:45:31+0300)
 
 **Изменения закона от 23.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №15)  
-Перечень изменений: [Законопроект №15. Требования к кандидатам на госслужбу — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1phB38sxDW5msKqPvCfIwnrIcA-tTDW_v3HWjTmqAoK0%2Fedit%3Ftab%3Dt.0&ctx=JRa1QYU8ggqR0QrJzW5b3UCh_jqsSp4oJzAFDf4TTO6TPLrPwGhXR8cHNX3AqSxmj-_E864-v7lsgCgmhkUhbQ0rjlcvuvmJZEK8dEFMu8sbelAvtd8ur-VMSGQUqU7s4LpWiS2DfJADRL3aWyxW8O1j0fpkoa0WFZWisYTp3q7vakXBOFc3MTs&hash=tonlusKZUEneh2LBCncW8lF_AEOE3P8lycHUDbL_cSQ)
+Перечень изменений: [Законопроект №15. Требования к кандидатам на госслужбу — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1phB38sxDW5msKqPvCfIwnrIcA-tTDW_v3HWjTmqAoK0%2Fedit%3Ftab%3Dt.0&ctx=lkSHCM-NowPC5PAsg9JSItnDreBZtEH_svpr5F61B4rZwb_RrZ6-PYKjQG-Z1u5umqQy5tCKX-zyXQ9cCgBqUDa-yu5WbCfGxOWylNeTE4KI6ECo9A6SRcIFYneV5ux3kn4biNBpdl9ifv0wWSLi0IF9ZJEFA9wx_iAZyfjnzlGx0rCWIf_XEdo&hash=ELh-P650iq9HLYYKLErtAhehPsJGqYnbuJFoMH6eMgY)

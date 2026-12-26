@@ -533,12 +533,12 @@
 ## Пост 3 — Alex Rons (2026-12-23T11:22:55+0300)
 
 **Изменения закона от 23.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №9)  
-Ознакомиться с законопроектом и внесенными изменениями можно по ссылке: [Законопроект №9. Что вправе делать IB и когда можно задержать агента — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F11zjC05FJz2Lx9PICBCxsGVv1u4brP2C4XgB5y9S2WDc%2Fedit%3Ftab%3Dt.0&ctx=P0-QgBi-bBj-nuQUQbtE62VxmLEh0kZsgSGwvcJ398RINzGhzDdIFFAIE4Xf4gaipnDgDDoejktbdf9xRIV8eB5eVpzFZ7uxRFMLo5gib5wglCePIS2TvbYeB1TnbyAqHlbphPgpQI9AyjCC7bBvstY2EL_E-NZyVwxNjfv_VZe5vpB4Q5SNG78&hash=ia2uJrDC_AQgzNB46Mlc6LRpEoCa7tbIy66exF9Og0Y)
+Ознакомиться с законопроектом и внесенными изменениями можно по ссылке: [Законопроект №9. Что вправе делать IB и когда можно задержать агента — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F11zjC05FJz2Lx9PICBCxsGVv1u4brP2C4XgB5y9S2WDc%2Fedit%3Ftab%3Dt.0&ctx=YtZJmtMRoz-ryEqpORPwKT5uoQHsfJaJX9GIYHe9qgNocWeFpyhkpQNS2cxs6aUMZiu_FNKsWb4LubsujKpHgDVVXLRryowOUn-411U0lqenowMiOKJC66uW0goYHz9xHrPx01nGIdmqLZp80ALDVHFR2jHS1RYX6pMZJAnaQdm7kEnkqCzhyIg&hash=LsHst_TVSKk8UkSk_c2ZGUC93s0y-DHXzYhG1EeYmSA)
 
 ## Пост 4 — Alex Rons (2026-12-23T12:35:39+0300)
 
 **Изменения закона от 23.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №14)  
-Перечень изменений: [Законопроект №14. Опознавательный знак и подтверждение службы в IB — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1-TWzWM0ZSido82a7EcWrYbTTVZUrCGDkhRfiUvNPafA%2Fedit%3Ftab%3Dt.0&ctx=t6PLU4rj3VqlJ3qlLA_EK9iLj376ZEp13TNHiUXAlIrKvJIzdNL47l-UT6-F6VR33McH0z2HXK3pCENx4NFvTAg08m2E_TLpnYVCDtfCyjqYy1IL_WiyVrA3OSNqXXAZFzg9YQQtdzJFmEhWEZ-CBfVNZuTrUmvgE3YmbKhTvRNCQkxio_uvssk&hash=HKa8UBrgFVaR8FicXqPWL_i6yMpax9v5JLcERIp9ogI)
+Перечень изменений: [Законопроект №14. Опознавательный знак и подтверждение службы в IB — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1-TWzWM0ZSido82a7EcWrYbTTVZUrCGDkhRfiUvNPafA%2Fedit%3Ftab%3Dt.0&ctx=IOsOTe1nMlSWK_XQtPgDmjkAEAaDj5bPed6QuAcIE_4Nxr_fxuJoRNUZ9_FZ9uvhTOli-5AJhrfN7fhBVBu7MYi90AshlUdw6yJy7nG74goOeK2xoahJ3ECgjlGGP2t4LqRAFFdWi-VOC-8lJecryXugQNmrSLfxD-tGKmTlvCVv26IVodeY_og&hash=OxK9XpQn1lj0MBzJQmMu2tlYkxSYe8pHVCWRAn7OTs8)
 
 ## Пост 5 — Alex Rons (2026-12-25T07:56:29+0300)
 
