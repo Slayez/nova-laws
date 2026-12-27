@@ -1,13 +1,13 @@
 # Закон о "Federal Investigation Bureau"
 
 - Источник: https://forum.nova-rp.com/threads/412054/
-- Автор: Nikita Toretto
+- Автор: Hiroshi
 - Дата: 2026-10-31T19:53:20+0300
 - Постов: 1
 
 ---
 
-## Nikita Toretto (2026-10-31T19:53:20+0300)
+## Hiroshi (2026-10-31T19:53:20+0300)
 
 ### **Закон «О Federal Investigation Bureau»**
 

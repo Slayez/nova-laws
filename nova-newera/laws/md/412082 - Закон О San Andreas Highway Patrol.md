@@ -1,13 +1,13 @@
 # Закон "О San Andreas Highway Patrol"
 
 - Источник: https://forum.nova-rp.com/threads/412082/
-- Автор: Nikita Toretto
+- Автор: Hiroshi
 - Дата: 2026-10-31T21:02:01+0300
 - Постов: 1
 
 ---
 
-## Nikita Toretto (2026-10-31T21:02:01+0300)
+## Hiroshi (2026-10-31T21:02:01+0300)
 
 ### **Закон «О San Andreas Highway Patrol»**
 

@@ -1,13 +1,13 @@
 # Закон о "Los Santos Police Department"
 
 - Источник: https://forum.nova-rp.com/threads/412080/
-- Автор: Nikita Toretto
+- Автор: Hiroshi
 - Дата: 2026-10-31T21:00:24+0300
 - Постов: 1
 
 ---
 
-## Nikita Toretto (2026-10-31T21:00:24+0300)
+## Hiroshi (2026-10-31T21:00:24+0300)
 
 ### **Закон «О Los Santos Police Department»**
 
