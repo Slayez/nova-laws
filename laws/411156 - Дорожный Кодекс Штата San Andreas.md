@@ -514,4 +514,4 @@
 ## Пост 2 — Alex Rons (2026-12-23T12:46:15+0300)
 
 **Изменения закона от 23.12.2026 по решению Конгресса штата Сан-Андреас (**Законопроект №16)  
-Перечень изменений: [Законопроект №16. Подведомственность по Дорожному кодексу — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1bklA5F0UcrVusO2l7471xp-Fq3jT8ERSR6Kgf22M32Y%2Fedit%3Ftab%3Dt.0&ctx=DJ-16a6l_-GmZ0K0YXtZVyvxbntaVraXTcevf-7wUuX8iaVVKx96F1cL7PxC6Q_kjlMsl_qd_lb5BxGxlNEP8mEif25oYheWqv-TnSoGBsE_1o7yc6G7yC-jFFEOj_rhUkdFduEifyZn9FFORaCeJQ8W-MnE9vqOz6nT8YzgGFR0Zm_nsqMLeP0&hash=cqsCLY_MUHCZvb_YDRv2x0EK9KAEX2Pmvjja7G_AbIA)
+Перечень изменений: [Законопроект №16. Подведомственность по Дорожному кодексу — Horizon](https://away.nova-rp.com/redirect?to=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1bklA5F0UcrVusO2l7471xp-Fq3jT8ERSR6Kgf22M32Y%2Fedit%3Ftab%3Dt.0&ctx=FGYigx3cOjte5GtGDb1PmZ1EX9_ayMcOkVJkAerh_rMy9-nmQkSNkWHfpWliEMpOlh6nwKNjQ03x9n93EmKYS1gxMcoTMWazXSGIE25Dc0-bnEQfMFY09v6Ro1I9j5vYFyqzT7Yjrri1vu21gUdmTpNUxdCTywAw-kaitRRThoyBhO4noqsQxLI&hash=MT_ny5hXTTIJoZZ174Obpg-KkD7dk3J0-P2v_y0HM4g)
