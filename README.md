@@ -19,7 +19,7 @@
 | **Nova RP · Horizon** | [форум 1478](https://forum.nova-rp.com/forums/1478/), [1479](https://forum.nova-rp.com/forums/1479/) | [общие правила Nova, форум 893](https://forum.nova-rp.com/forums/893/) | 37 + 39 = **76** |
 | **Nova RP · Mirage** | [форум 929](https://forum.nova-rp.com/forums/929/) | общие правила Nova (`rules/`) | 28 + 39 = **67** |
 | **Nova RP · New Era** | [форум 1320](https://forum.nova-rp.com/forums/1320/) | общие правила Nova (`rules/`) | 33 + 39 = **72** |
-| **RMRP** | [forum.rmrp.ru/forums/laws](https://forum.rmrp.ru/forums/laws/) | [общие правила 308](https://forum.rmrp.ru/forums/obschie-pravila-proekta.308/), [криминальные организации 309](https://forum.rmrp.ru/forums/pravila-kriminalnyx-organizacij.309/), [государственные организации 310](https://forum.rmrp.ru/forums/pravila-gosudarstvennyx.organizacij.310/) | 31 + 27 = **58** |
+| **RMRP** | [forum.rmrp.ru/forums/laws](https://forum.rmrp.ru/forums/laws/) | [общие правила 308](https://forum.rmrp.ru/forums/obschie-pravila-proekta.308/), [криминальные организации 309](https://forum.rmrp.ru/forums/pravila-kriminalnyx-organizacij.309/), [государственные организации 310](https://forum.rmrp.ru/forums/pravila-gosudarstvennyx-organizacij.310/) | 31 + 27 = **58** |
 
 Общие правила Nova RP хранятся один раз в `rules/` и не дублируются в папках Mirage и New Era.
 Их подмешивает сборщик бандлов при сборке.
@@ -40,15 +40,17 @@
 | `nova-newera/bundle.json` | New Era: 72 документа (33 закона + 39 общих правил Nova) |
 | `rmrp/bundle.json` | RMRP: 58 документов (31 закон + 27 правил) |
 | `index.md` | оглавление законов Horizon со ссылками на темы форума |
-| `tools/make_bundle.py` | локальный сборщик только Horizon-бандла (для полной сборки используется `build_all_bundles.py`) |
+| `tools/lawbase_pipeline.py` | полный сбор, валидация, транзакционная запись всех баз |
+| `tools/make_bundle.py` | совместимая команда проверки существующих бандлов без записи |
 
 `bundle.json` каждого сервера содержит:
 
 ```json
 {
   "schema": 1,
+  "project": "nova-sa",
   "repo": "https://github.com/Slayez/nova-laws",
-  "generatedAt": "2026-12-23T14:21:45+03:00",
+  "generatedAt": "2026-12-29T16:37:18+03:00",
   "count": 76,
   "docs": [
     {
@@ -71,7 +73,7 @@
 
 Именно поле `generatedAt` сравнивает приложение: если на GitHub оно новее
 локального, бандл скачивается и применяется. Все четыре бандла собираются с общим
-`generatedAt` за один запуск. Текущий срез: **2026-12-23T14:21:45+03:00**.
+`generatedAt` за один запуск. Текущий срез: **2026-12-29T16:37:18+03:00**.
 
 Формат имени файла: `<id темы> - <название>.md`.
 
@@ -96,32 +98,42 @@
 
 ## Как обновлять
 
-Полное обновление всех четырёх серверов и обоих репозиториев — один запуск
-`D:\ai\RP\update-laws.cmd`:
+Полное **локальное** обновление всех четырёх серверов и обоих наборов данных —
+`D:\ai\RP\update-laws.cmd`. Оно сохраняет существующий процесс подготовки доступа к форуму,
+но больше не запускает отдельные небезопасные загрузки и не делает автоматический
+`git commit` или `git push`.
 
-1. Opera GX с отдельным профилем и CDP-портом `9222` проходит JS-челлендж форума.
-2. `tools\probe.py`, `tools\download.py`, `tools\build_index.py` — законы Horizon.
-3. `tools\probe893.py`, `tools\collect893.py`, `tools\download_rules.py` — общие правила Nova RP.
-4. Обновлённые законы Horizon и общие правила копируются в `nova-laws`.
-5. `python tools\fetch_lawbase.py mirage newera rmrp` — законы Mirage (форум 929),
-   законы New Era (форум 1320), законы и правила RMRP (forum.rmrp.ru).
-   Mirage и New Era скачивают только свои законы (`rules: []` в конфиге), общие
-   правила Nova не дублируются; RMRP качает только собственные 3 форума правил.
-6. `python tools\clean_rules.py` и `python tools\build_all_bundles.py` — чистка правил
-   и пересборка всех четырёх `bundle.json` в `nova-laws` и `law-helper/data/`.
-7. `git commit` + `git push` в `nova-laws` и `law-helper`.
+1. Сбор всех страниц каждого обязательного форума и всех постов каждой темы
+   во временном срезе без замены действующей базы.
+2. Проверка источника, количества тем и постов, прежних ID, дубликатов,
+   метаданных, текста Markdown, сохранности ссылок на изображения.
+   Ошибка хотя бы одного обязательного раздела останавливает всё обновление.
+3. Сбор четырёх бандлов с одним `generatedAt` и манифестом SHA-256 текстов
+   (поле `integrity` новых выгрузок). Общие правила Nova используются всеми
+   тремя серверами Nova, но не RMRP.
+4. Локальная транзакционная запись Markdown, метаданных, индекса и всех
+   восьми копий бандлов. Старые переименованные файлы с проверенным ID
+   и источником архивируются; неизвестные файлы не удаляются.
+   Резервные оригиналы находятся в `.lawbase-transactions/` рядом с репозиториями.
+   Ошибка записи или проверки запускает откат.
+5. Независимая проверка побайтового совпадения данных в двух репозиториях.
 
-`fetch_lawbase.py` сам чистит служебные префиксы заголовков (`Закрыто «…»`, `Архив`
-и т.п.), удаляет устаревшие `.md` после переименования темы и не сохраняет пустую
-базу, если форум не отдал список тем или все загрузки упали.
+После успешного обновления просмотрите `git status` и diff в обоих репозиториях.
+Коммиты и push выполняются отдельно **только после проверки**; приложение
+получит новую базу после согласованной публикации.
 
-Ручные команды для отдельных проектов:
+Проверка текущего среза без сети и без записи:
 
 ```powershell
-python tools\fetch_lawbase.py mirage newera rmrp
-python tools\clean_rules.py
-python tools\build_all_bundles.py
+python -B tools\lawbase_pipeline.py --verify-existing
+python -B nova-laws\tools\test_lawbase_pipeline.py
 ```
+
+Команды запускаются из `D:\ai\RP`. Старые скрипты частичной загрузки
+отключены; `tools/make_bundle.py` теперь проверяет существующие данные,
+а не помечает старые документы свежей выгрузкой. Подробнее:
+[инструкция по загрузке и откату](tools/README.md).
+
 
 Каждый коммит — срез законодательства. Историю изменений конкретного документа
 можно смотреть через:
